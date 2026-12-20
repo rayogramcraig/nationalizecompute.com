@@ -1,2 +1,2 @@
-# nationlizecomute.com
-nationlizecomute.com
+# nationalizecompute.com
+nationalizecompute.com
